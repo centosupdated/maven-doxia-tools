@@ -1,6 +1,6 @@
 Name:		maven-doxia-tools
 Version:	1.4
-Release:	13%{?dist}
+Release:	14%{?dist}
 Summary:	Maven Doxia Integration Tools
 
 License:	ASL 2.0
@@ -66,6 +66,9 @@ API documentation for %{name}.
 %doc LICENSE
 
 %changelog
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 1.4-14
+- Mass rebuild 2013-12-27
+
 * Fri Aug 16 2013 Stanislav Ochotnicky <sochotnicky@redhat.com> - 1.4-13
 - Migrate away from mvn-rpmbuild (#997442)
 
